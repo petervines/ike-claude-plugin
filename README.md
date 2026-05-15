@@ -28,10 +28,11 @@ from whichever ike-shaped server is connected.
 
 ### 2. Install this plugin
 
-From a public release (when available):
+Claude Code only (macOS and Windows). ChatGPT and other MCP clients use the
+connector + built-in prompts instead — they cannot install this plugin.
 
 ```
-/plugin marketplace add ike-scholar/claude-plugin
+/plugin marketplace add petervines/ike-claude-plugin
 /plugin install ike@ike-scholar
 ```
 
@@ -91,10 +92,11 @@ Common cases:
 
 ## Status
 
-This plugin currently ships from the `ike-scholar` repository at
-`plugin/ike/`. Publication to a public Claude Code marketplace is a planned
-follow-up. Internal users can install directly from a local checkout (see
-above).
+Source of truth lives in the `ike-scholar` repository at `plugin/ike/`. It is
+published to the public marketplace repo
+[`petervines/ike-claude-plugin`](https://github.com/petervines/ike-claude-plugin)
+via `git subtree` — that is what end users install. Internal developers can
+also install from a local checkout (see above).
 
 ## License
 

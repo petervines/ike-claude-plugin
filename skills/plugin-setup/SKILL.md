@@ -53,7 +53,7 @@ recommends.
 After the connector is working, install the plugin:
 
 ```
-/plugin marketplace add ike-scholar/claude-plugin
+/plugin marketplace add petervines/ike-claude-plugin
 /plugin install ike@ike-scholar
 ```
 
