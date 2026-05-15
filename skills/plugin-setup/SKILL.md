@@ -50,21 +50,36 @@ recommends.
 
 ## Step 2 — Install this plugin
 
-After the connector is working, install the plugin:
+This plugin works in **Claude Desktop** and **Claude Code** (macOS and
+Windows). ChatGPT and other MCP clients cannot install plugins — they use
+the connector + built-in prompts only.
+
+### Claude Desktop
+
+1. Open Settings → Plugins, then select the **Personal** tab.
+2. Click the **+** next to *Local uploads* → **Add marketplace**.
+3. In the URL field enter `petervines/ike-claude-plugin`, then click **Sync**.
+4. Open the synced marketplace and install the **ike** plugin.
+5. Restart Claude Desktop if the skills don't appear.
+
+Prefer *Add marketplace* over *Upload plugin* — the marketplace stays in
+sync with upstream fixes; an upload is a frozen local snapshot.
+
+### Claude Code (CLI)
 
 ```
 /plugin marketplace add petervines/ike-claude-plugin
 /plugin install ike@ike-scholar
 ```
 
-If the user is installing from a local checkout (internal team workflow):
+Internal team members can install from a local checkout instead:
 
 ```
 /plugin marketplace add /path/to/ike-scholar/plugin/ike
 /plugin install ike@ike-scholar
 ```
 
-Restart Claude Code if skills don't appear.
+Restart the client if skills don't appear.
 
 ## Verifying it works
 

@@ -28,22 +28,30 @@ from whichever ike-shaped server is connected.
 
 ### 2. Install this plugin
 
-Claude Code only (macOS and Windows). ChatGPT and other MCP clients use the
-connector + built-in prompts instead — they cannot install this plugin.
+Works in **Claude Desktop** and **Claude Code** (macOS and Windows). ChatGPT
+and other MCP clients use the connector + built-in prompts instead — they
+cannot install this plugin.
+
+**Claude Desktop:** Settings → Plugins → *Personal* tab → **+** next to
+*Local uploads* → **Add marketplace** → enter `petervines/ike-claude-plugin`
+→ **Sync** → install the **ike** plugin. (Prefer *Add marketplace* over
+*Upload plugin* so you get upstream fixes automatically.)
+
+**Claude Code:**
 
 ```
 /plugin marketplace add petervines/ike-claude-plugin
 /plugin install ike@ike-scholar
 ```
 
-From a local checkout of `ike-scholar`:
+From a local checkout of `ike-scholar` (internal team workflow):
 
 ```
 /plugin marketplace add /path/to/ike-scholar/plugin/ike
 /plugin install ike@ike-scholar
 ```
 
-Restart Claude Code if the skills don't appear in the available-skills list.
+Restart the client if the skills don't appear.
 
 ## Capabilities
 
