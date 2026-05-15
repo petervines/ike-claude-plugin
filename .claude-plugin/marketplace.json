@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ike-scholar",
+  "description": "ike research skills and research-assistant agent for Claude Code",
+  "owner": {
+    "name": "ike",
+    "url": "https://ike-scholar.com"
+  },
+  "plugins": [
+    {
+      "name": "ike",
+      "description": "AI-powered research with verified citations from your curated document corpus",
+      "source": "./",
+      "category": "research"
+    }
+  ]
+}
