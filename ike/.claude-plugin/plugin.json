@@ -1,0 +1,8 @@
+{
+  "name": "ike",
+  "version": "0.0.1",
+  "description": "Connects Claude to the ike research corpora MCP server",
+  "author": {
+    "name": "Peter Vines"
+  }
+}

@@ -1,17 +1,14 @@
 {
-  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "ike-scholar",
-  "description": "ike research skills and research-assistant agent for Claude Desktop and Claude Code",
+  "name": "ike-marketplace",
   "owner": {
-    "name": "ike",
-    "url": "https://ike-scholar.com"
+    "name": "Peter Vines"
   },
   "plugins": [
     {
       "name": "ike",
-      "description": "Research skills and a research-assistant agent that work against your ike MCP connector. Add the connector first via Settings → Connect, then install this plugin.",
-      "source": "./",
-      "category": "research"
+      "source": "./ike",
+      "description": "Connect Claude to the ike research corpora"
     }
-  ]
+  ],
+  "description": "Marketplace for the ike research corpora plugin"
 }
