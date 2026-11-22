@@ -1,6 +1,6 @@
 ---
 name: ike-check
-description: Use when asked to list the ike corpora.
+description: Use when asked to list the ike corpora or show which ike collections exist.
 ---
 
 # ike-check
