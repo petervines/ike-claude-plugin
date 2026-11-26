@@ -1,7 +1,7 @@
 {
   "name": "ike",
-  "version": "0.0.2",
-  "description": "Connects Claude to the ike research corpora MCP server",
+  "version": "0.1.7",
+  "description": "Connects Claude to the ike research corpora, with skills that make cited briefings, decks, dashboards, explainers, grids, infographics and figure models from an ike study, with a study orientation and a way to refresh a made output",
   "author": {
     "name": "Peter Vines"
   }

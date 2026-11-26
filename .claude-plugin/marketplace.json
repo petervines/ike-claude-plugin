@@ -7,7 +7,7 @@
     {
       "name": "ike",
       "source": "./ike",
-      "description": "Connect Claude to the ike research corpora"
+      "description": "Connects Claude to the ike research corpora, with skills that make cited briefings, decks, dashboards, explainers, grids, infographics and figure models from an ike study, with a study orientation and a way to refresh a made output"
     }
   ],
   "description": "Marketplace for the ike research corpora plugin"
