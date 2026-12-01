@@ -11,10 +11,6 @@ Run quick passage-level search across one or more ike corpora and return citatio
 
 For deeper multi-source analysis, hand off to the `academic-review` skill. For claim evaluation with a verdict scale, hand off to `source-verification`. To navigate a single document's structure, use `document-navigator`.
 
-## Before Starting
-
-Call `get_server_instructions` once per session. The server may return corpus-specific search guidance (scope constraints, house rules on query phrasing) that overrides the defaults below. Apply that guidance for the rest of the session.
-
 ## Process
 
 1. **Discover corpora if scope is unclear.** Call `list_corpora` to see available collections when the user hasn't named one. If the user's request is effectively "show me what I have", display the corpora list with document counts and stop — ask what they'd like to search for before running a query.
@@ -50,7 +46,7 @@ Present results as a numbered list. Each entry should be independently readable:
 Want me to read any of these in detail, or refine the search?
 ```
 
-Use `citation_text` as the visible label inside each markdown link, or `citation_short_text` when a result carries no `citation_text` (a concise search) — the MCP `get_server_instructions` rules require human-readable citation labels, not bare URLs.
+Use `citation_text` as the visible label inside each markdown link, or `citation_short_text` when a result carries no `citation_text` (a concise search) — the server instructions require human-readable citation labels, not bare URLs.
 
 ## Edge Cases
 

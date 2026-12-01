@@ -9,10 +9,6 @@ description: Check a claim against primary sources in ike and give a verdict wit
 
 Verify claims against corpus documents using structured evidence evaluation and the ike MCP tools. Produce a rigorous, citation-backed verdict that distinguishes supported claims from unsupported ones — and makes the evidential basis transparent at every step.
 
-## Before Starting
-
-Call `get_server_instructions` before doing anything else. The server may return corpus-specific verification guidance (preferred evidentiary standards, house rules, scope constraints) that overrides the defaults below. Apply that guidance for the rest of the session.
-
 ## Methodology
 
 Execute all four steps in order for every verification request.

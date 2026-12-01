@@ -11,10 +11,6 @@ Interactively browse a single ike document — metadata, table of contents, and 
 
 For corpus-wide discovery, use `corpus-search`. For sustained multi-source analysis, use `academic-review` or `article-writing`. For claim evaluation, use `source-verification`.
 
-## Before Starting
-
-Call `get_server_instructions` once per session. The server may return corpus-specific guidance on document handling that overrides the defaults below.
-
 ## Resolving the Document
 
 The user may refer to a document in one of three ways. Handle each case before any content retrieval:

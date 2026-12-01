@@ -10,12 +10,14 @@ After installing, open the plugin's Connectors tab and connect `ike`. Claude sig
 
 - `corpus-search` — Search ike corpora or a study's sources for passages on a topic, with citation-linked results. Use when asked to search the corpus, find documents on a subject, or report what the sources say.
 - `document-navigator` — Open one ike document and browse its metadata, table of contents and sections. Use when asked to open, explore or read a section of a specific ike document.
+- `ike-guide` — Use when the user asks how to do something in ike, what a panel or lens shows, or where a feature is. Explains briefly, then offers to do it.
 - `make-briefing` — Write a briefing, report, study guide, chronology report or FAQ from an ike research study, every claim cited. Use when asked for a document or write-up from an ike study.
 - `make-dashboard` — Build a dashboard of an ike research study from the counts ike returns, such as passages over time, names, connections and health. Use when asked for a dashboard or overview of an ike study.
 - `make-deck` — Make a slide deck or presentation from an ike research study, with every fact and quotation taken from ike and cited. Use when asked for a presentation, deck or slides from an ike study.
 - `make-explainer` — Make an interactive explainer or clickable timeline from an ike research study, each step backed by cited passages. Use when asked for an interactive explainer or walkthrough of an ike study.
 - `make-grid` — Make a spreadsheet of sources against questions from an ike research study, each cell a short cited answer. Use when asked for a spreadsheet, grid or comparison table of ike sources.
 - `make-infographic` — Make a one-page infographic or poster of an ike research study, drawn as code from ike counts with cited quotations. Use when asked for an infographic, poster or visual summary of an ike study.
+- `make-map` — Make a map of the places an ike study's sources name, on period maps where ike holds them. Use when asked to map, plot or show where something happened.
 - `make-model` — Make a spreadsheet of the figures in an ike study's sources, such as casualties, losses or strengths, each figure cited. Use when asked for a model, a table of figures or numbers from ike sources.
 - `orient` — Orient in an ike research study in chat - what its sources hold and over what span, the focus period, the gaps, corpora worth adding and first questions. Use when starting work in an ike study.
 - `refresh-artifact` — Refresh an output made from an ike study against the study as it is now, unattended. Re-fetches its counts and re-checks its quotations only when the study has moved. Use as a scheduled task.
