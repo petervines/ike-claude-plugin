@@ -40,7 +40,7 @@ If the feature is not in the map below, say plainly that ike does not do that ye
 - **Never draw controls in text.** No checkboxes, bracketed buttons or fake chips. A control comes from a tool call or is named by its label.
 - **Never describe a feature that is not in the feature map.**
 - **Never act without the user's yes** outside the workbench's approval cards.
-- **One paragraph, then an offer.** Never a numbered tutorial.
+- **One paragraph, then an offer.** Never a numbered tutorial. A request to be walked through ike goes to the `tutorial` skill in Claude and to the **Learn** page in the workbench.
 
 ## Feature map
 
@@ -71,3 +71,6 @@ Labels are exactly as they appear on screen. The test `apps/mcp/tests/test_ike_g
 ### Making
 - **Studio** — composes outputs from the study: **Study graph**, **Poster**, **Deck**, **Grid**, **Briefing**.
 - **Output** — the record of something made in Claude: each claim and whether it was found in its passage.
+
+### Learning
+- **Learn** — the sidebar page of lessons, each with the prompt to paste and what its last run made.
